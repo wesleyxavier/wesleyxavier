@@ -4,7 +4,7 @@
 
 📍 Maringá - PR
 
-Atuo principalmente com backend em **C# / .NET** e no frontend com **Blazor** e **Angular**.
+Atuo principalmente com backend em **C# / .NET** e no frontend com **Blazor** e **Angular**, mas não para por aqui...
 
 <p align="left">
     <a href="https://www.linkedin.com/in/wesley-xavier-de-oliveira">
